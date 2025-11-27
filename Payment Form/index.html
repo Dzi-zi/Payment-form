@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test1</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <h1>Address Information</h1>
+    <form id="addressForm">
+        <fieldset>
+            <legend>Billing Address</legend>
+            <div class="form-group">
+                <label for="FirstName">First Name:</label>
+                <input type="text" id="FirstName" required placeholder="Enter first name">
+            </div>
+            <div class="form-group">
+                <label for="LastName">Last Name:</label>
+                <input type="text" id="LastName" required placeholder="Enter last name">
+            </div>
+            <div class="form-group">
+                <label for="Street">Street Address:</label>
+                <input type="text" id="Street" required placeholder="Enter street address">
+            </div>
+
+            <div class="form-group">
+                <label for="City">City:</label>
+                <input type="text" id="City" required placeholder="Enter city">
+            </div>
+            <div class="form-group">
+                <label for="State">State:</label>
+                <select id="State" required>
+                    <option value="" disabled selected>Province</option>
+                    <option value="AL">Alberta</option>
+                    <option value="BC">British Columbia</option>
+                    <option value="MB">Manitoba</option>
+                    <option value="NB">New Brunswick</option>
+                    <option value="NL">Newfoundland</option>
+                    <option value="NS">Nova Scotia</option>
+                    <option value="ON">Ontario</option>
+                    <option value="PE">Prince Edward Island</option>
+                    <option value="QC">Quebec</option>
+                    <option value="SK">Saskatchewan</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="Zip">Zip Code:</label>
+                <input type="text" id="Zip" required placeholder="Enter zip code"> 
+            </div>
+            <div class="form-group">
+
+            <label for="Phone">Phone:</label>
+                <input type="tel" id="Phone" required placeholder="Enter phone number"> 
+            </div>
+        </fieldset>
+
+        <label><input type="checkbox" id="Same as"> Same as Billing Address</label>
+
+        <fieldset>
+            <legend>Shipping Address</legend>
+            <div class="form-group">
+                <label for="FirstName">First Name:</label>
+                <input type="text" id="FirstName" required placeholder="Enter first name">
+            </div>
+            <div class="form-group">
+                <label for="LastName">Last Name:</label>
+                <input type="text" id="LastName" required placeholder="Enter last name">
+            </div>
+            <div class="form-group">
+                <label for="Street">Street Address:</label>
+                <input type="text" id="Street" required placeholder="Enter street address">
+            </div>
+            <div class="form-group">
+                <label for="City">City:</label>
+                <input type="text" id="City" required placeholder="Enter city">
+            </div>
+            <div class="form-group">
+                <label for="State">State:</label>
+                <select id="State" required>
+                    <option value="" disabled selected>Province</option>
+                    <option value="AL">Alberta</option>
+                    <option value="BC">British Columbia</option>
+                    <option value="MB">Manitoba</option>
+                    <option value="NB">New Brunswick</option>
+                    <option value="NF">Newfoundland</option>
+                    <option value="NS">Nova Scotia</option>
+                    <option value="ON">Ontario</option>
+                    <option value="PE">Prince Edward Island</option>
+                    <option value="QB">Quebec</option>
+                    <option value="SK">Saskatchewan</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="Zip">Zip Code:</label>
+                <input type="text" id="Zip" required placeholder="Enter zip code">
+            </div>
+            <div class="form-group">
+                <label for="Phone">Phone:</label>
+                <input type="tel" id="Phone" required placeholder="Enter phone number"> 
+            </div>
+        </fieldset>
+
+        <button type="submit" id="submitBtn">Submit</button>
+    </form>
+
+    <script src="java.js"></script>
+</body>
+</html>
